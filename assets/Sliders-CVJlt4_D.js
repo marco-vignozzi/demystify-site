@@ -1,0 +1,1 @@
+import{ga as e}from"./index-DIC3J2F2.js";var t={sliders:`_sliders_g6sqk_1`},n=e(),r=({children:e})=>(0,n.jsx)(`div`,{className:t.sliders,children:e});export{r as t};

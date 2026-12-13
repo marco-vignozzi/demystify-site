@@ -1,0 +1,1 @@
+import{Gi as e}from"./index-DIC3J2F2.js";var t=(t,n,r)=>`${e(t)} ${t===1?n:r}`;function n(e){let t=String(e);return/^(8|11?(?!\d))/.test(t)&&!t.startsWith(`1º`)?`l'${t}`:`il ${t}`}var r=new Intl.NumberFormat(`it-IT`,{minimumFractionDigits:1,maximumFractionDigits:1}),i=e=>r.format(e);export{i as n,n as r,t};

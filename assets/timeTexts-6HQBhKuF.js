@@ -1,0 +1,1 @@
+var e={play:`Fai ripartire il tempo`,pause:`Ferma il tempo`,slow:`Rallenta il tempo`,rewind:`Riavvolgi`};export{e as t};
